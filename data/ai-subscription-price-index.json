@@ -1,0 +1,218 @@
+{
+  "dataset": "Admall AI Subscription & API Token Price Index",
+  "version": "2026.12.15",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "maintainer": "Admall AI (admallai.com)",
+  "snapshot_date": "2026-12-15",
+  "update_cadence": "weekly",
+  "next_scheduled_update": "2026-12-19",
+  "compliance_notes": [
+    "Anthropic/Claude consumer subscription prices are intentionally excluded from this dataset.",
+    "Anthropic API token rates are published strictly for developer reference; Admall AI tops up OpenAI API only and does not offer Anthropic/Claude API top-ups.",
+    "Admall AI is an independent service and is not affiliated with OpenAI, Anthropic, Google, Midjourney, or SpaceXSI (Grok)."
+  ],
+  "fx_reference": {
+    "source_name": "Central Bank of the Russian Federation (CBR)",
+    "rate_date": "2026-12-12",
+    "usd_rub": 82.7937,
+    "eur_rub": 89.8726,
+    "official_source_url": "https://www.cbr.ru/currency_base/daily/"
+  },
+  "subscriptions_and_api": [
+    {
+      "vendor": "OpenAI",
+      "service": "ChatGPT Go",
+      "tier_or_unit": "Monthly consumer plan (US baseline)",
+      "official_usd": 8,
+      "official_billing_note": "US monthly list price; varies by country (launched globally Jan 2026)",
+      "admall_usd": null,
+      "admall_delivery_note": "Not fulfilled; verify official local pricing",
+      "official_source_label": "OpenAI Announcement",
+      "official_source_url": "https://openai.com/index/introducing-chatgpt-go",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "vendor": "OpenAI",
+      "service": "ChatGPT Plus",
+      "tier_or_unit": "Monthly consumer plan",
+      "official_usd": 20,
+      "official_billing_note": "Official monthly subscription; includes GPT-6.3 Astra (3x GPT-6.2 Astra usage)",
+      "admall_usd": 16,
+      "admall_delivery_note": "$16 USDT (TRC20), 5-15 min delivery",
+      "official_source_label": "chatgpt.com/pricing",
+      "official_source_url": "https://chatgpt.com/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "vendor": "OpenAI",
+      "service": "ChatGPT Pro 100 (formerly 5X)",
+      "tier_or_unit": "Monthly consumer plan",
+      "official_usd": 100,
+      "official_billing_note": "Official ChatGPT Pro 100 tier; verify live terms at chatgpt.com/pricing",
+      "admall_usd": 87,
+      "admall_delivery_note": "$87 USDT (TRC20), 5-15 min delivery",
+      "official_source_label": "chatgpt.com/pricing",
+      "official_source_url": "https://chatgpt.com/pricing",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "vendor": "OpenAI",
+      "service": "ChatGPT Pro 200 (formerly 20X)",
+      "tier_or_unit": "Monthly consumer plan",
+      "official_usd": 200,
+      "official_billing_note": "Official ChatGPT Pro 200 tier; verify live terms at chatgpt.com/pricing",
+      "admall_usd": 145.99,
+      "admall_delivery_note": "$145.99 USDT (TRC20), 5-15 min delivery",
+      "official_source_label": "chatgpt.com/pricing",
+      "official_source_url": "https://chatgpt.com/pricing",
+      "verified_at": "2026-12-15"
+    },
+    {
+      "vendor": "OpenAI",
+      "service": "OpenAI Platform API Credits",
+      "tier_or_unit": "Prepaid developer balance (Build >=$5 / Launch >=$100 / Grow >=$500)",
+      "official_usd": null,
+      "official_billing_note": "Pay-as-you-go prepaid credits in platform.openai.com; usage tiers Build ($500/mo cap), Launch ($5,000/mo cap), Grow ($200,000/mo cap)",
+      "admall_usd": 20,
+      "admall_delivery_note": "From $20 USDT minimum direct OpenAI console top-up (5-15 min)",
+      "official_source_label": "developers.openai.com",
+      "official_source_url": "https://developers.openai.com/api/docs/guides/rate-limits",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "vendor": "OpenAI",
+      "service": "GPT-6.3 Astra API (<=272K context)",
+      "tier_or_unit": "Per 1M tokens (input / cached input / output)",
+      "official_usd": "8 / 0.40 / 40",
+      "official_billing_note": "Released 2026-12-11; >272K context $16/$0.80/$60; Fast 2x; Batch 50% off",
+      "admall_usd": 20,
+      "admall_delivery_note": "Funded via official OpenAI API credits from $20 USDT",
+      "official_source_label": "developers.openai.com",
+      "official_source_url": "https://developers.openai.com/api/docs/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "vendor": "Google",
+      "service": "Google AI Pro (formerly Gemini Advanced)",
+      "tier_or_unit": "Monthly consumer plan",
+      "official_usd": 19.99,
+      "official_billing_note": "$19.99/mo via Google One AI plans",
+      "admall_usd": null,
+      "admall_delivery_note": "Live USDT quote via support desk (5-15 min)",
+      "official_source_label": "Google Official Blog",
+      "official_source_url": "https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "vendor": "Google",
+      "service": "Google AI Ultra",
+      "tier_or_unit": "Monthly consumer plans (5x / 20x Pro usage)",
+      "official_usd": "99.99 / 200",
+      "official_billing_note": "$99.99/mo (5x Pro) and $200/mo top tier (20x Pro, reduced from $250 per Google I/O 2026 blog)",
+      "admall_usd": null,
+      "admall_delivery_note": "Live USDT quote via support desk (5-15 min)",
+      "official_source_label": "Google Official Blog",
+      "official_source_url": "https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "vendor": "Midjourney",
+      "service": "Midjourney (Basic / Standard / Pro / Mega)",
+      "tier_or_unit": "Monthly plans",
+      "official_usd": null,
+      "official_billing_note": "Verify current Basic/Standard/Pro/Mega tiers live on official Midjourney docs",
+      "admall_usd": null,
+      "admall_delivery_note": "Live USDT quote via support desk (5-15 min)",
+      "official_source_label": "docs.midjourney.com",
+      "official_source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "vendor": "SpaceX Super Intelligence LLC (Grok)",
+      "service": "Grok (Free / Plus / Premium / Super / Ultra)",
+      "tier_or_unit": "Monthly consumer plans (reference only)",
+      "official_usd": "0 / 8 / 30 / 100 / 200",
+      "official_billing_note": "Includes Grok Build (Cursor became Grok Build on 2026-11-30); third-party models billed separately",
+      "admall_usd": null,
+      "admall_delivery_note": "Not sold by Admall AI (informational benchmark only)",
+      "official_source_label": "grok.com/pricing",
+      "official_source_url": "https://grok.com/pricing",
+      "verified_at": "2026-12-10"
+    }
+  ],
+  "anthropic_api_token_rates_reference_only": [
+    {
+      "model": "Fable 5.2 / Mythos 5.2",
+      "input_usd_per_1m": 8,
+      "output_usd_per_1m": 40,
+      "note": "Mythos limited to verified orgs; informational only, not sold by Admall AI",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "model": "Fable 5.1 / Fable 5",
+      "input_usd_per_1m": 10,
+      "output_usd_per_1m": 50,
+      "note": "Flagship reasoning family; informational only",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "model": "Opus 5.5",
+      "input_usd_per_1m": 4,
+      "output_usd_per_1m": 20,
+      "note": "Latest Opus tier; informational only",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "model": "Opus 5 / 4.8 / 4.7 / 4.6",
+      "input_usd_per_1m": 5,
+      "output_usd_per_1m": 25,
+      "note": "Previous Opus generation; informational only",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "model": "Sonnet 5.5 / Sonnet 5",
+      "input_usd_per_1m": 2,
+      "output_usd_per_1m": 10,
+      "note": "Default production coding & agents; informational only",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "model": "Sonnet 4.6",
+      "input_usd_per_1m": 3,
+      "output_usd_per_1m": 15,
+      "note": "Earlier Sonnet tier; informational only",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "model": "Haiku 5.5 (<=100K prompt)",
+      "input_usd_per_1m": 0.1,
+      "output_usd_per_1m": 0.5,
+      "note": ">$0.50 / $2.50 above 100K prompt; informational only",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    },
+    {
+      "model": "Haiku 4.5",
+      "input_usd_per_1m": 1,
+      "output_usd_per_1m": 5,
+      "note": "Legacy fast tier; informational only",
+      "official_source_url": "https://docs.anthropic.com/en/docs/about-claude/pricing",
+      "verified_at": "2026-12-12"
+    }
+  ],
+  "payment_benchmarks": {
+    "openrouter_crypto_fee_pct": 5,
+    "openrouter_card_fee_pct": 5.5,
+    "openrouter_card_min_usd": 0.8,
+    "openrouter_source_url": "https://openrouter.ai/docs/faq",
+    "openai_gift_card_range_usd": "15-250",
+    "openai_gift_card_source_url": "https://help.openai.com/en/articles/20001491-buying-and-redeeming-openai-gift-cards"
+  }
+}
