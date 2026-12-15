@@ -1,16 +1,32 @@
-# 2026 AI Subscription & API Token Price Index (December 2026)
+# 2026 AI Subscription & API Token Price Index (Open Dataset · CC BY 4.0)
 
-Live web table: **https://bujiawen597.github.io/ai-subscription-price-index-2026/**
+Maintained by **Admall AI** (independent AI subscription & OpenAI API billing research team; not affiliated with OpenAI, Anthropic, Google, Midjourney, or SpaceXSI).
 
-A transparent, source-verified pricing dataset covering major AI consumer subscriptions, developer API token tiers, payment platform fees, and Central Bank of Russia (CBR) FX reference rates as of **December 12, 2026** (`1 USD = 82.7937 RUB`).
+Live static viewer: `https://bujiawen597.github.io/ai-subscription-price-index-2026/`
 
-## Snapshot Highlights (Verified Dec 12, 2026)
-- **OpenAI ChatGPT Go / Plus:** Official $8/mo (US) and $20/mo; Admall AI ChatGPT Plus at **$16 USDT** (Pro 5X $87 / Pro 20X $145.99; 5–15 min delivery).
-- **OpenAI GPT-6.3 Astra API (released Dec 11, 2026):** `$8 / $0.40 / $40` per 1M tokens (input / cached input / output, <=272K context); `$16 / $0.80 / $60` (>272K); Fast 2x; Batch 50% off. In ChatGPT & Codex, GPT-6.3 Astra starts on **ChatGPT Plus** (excluded from Free and Go).
-- **Google AI Pro (formerly Gemini Advanced):** $19.99/mo ($199.99/yr), 5 TB or 10 TB storage depending on plan; **Google AI Ultra:** $99.99/mo (5x tier) and $200/mo (20x top tier, reduced from $250).
-- **Anthropic API Token Reference (informational only):** Opus 5.5 `$4/$20`, Sonnet 5.5 `$2/$10`, Haiku 5.5 `$0.10/$0.50` (<=100K) per 1M tokens. *Note: Admall AI does not top up Anthropic/Claude API and publishes no Claude consumer subscription prices.*
-- **Grok Benchmark (not sold by Admall AI):** Free $0 / Plus $8 / Premium $30 / Super $100 / Ultra $200/mo (Cursor became Grok Build on Nov 30, 2026).
+## Open Data Downloads (Updated Weekly · CC BY 4.0)
 
-## Live Interactive Index (EN & RU)
-- English full index + changelog: [Admall AI Subscription Price Index](https://admallai.com/ai-subscription-price-index?utm_source=github_pages&utm_medium=referral&utm_campaign=wave1_hubs)
-- Russian RUB-converted index: [Индекс цен ИИ-подписок 2026 (ЦБ РФ)](https://admallai.com/ru/ai-subscription-price-index?utm_source=github_pages&utm_medium=referral&utm_campaign=wave1_hubs)
+- **CSV dataset**: [`data/ai-subscription-price-index.csv`](./data/ai-subscription-price-index.csv)
+- **JSON dataset**: [`data/ai-subscription-price-index.json`](./data/ai-subscription-price-index.json)
+- **Schema & Column Reference**: [`DATA_DICTIONARY.md`](./DATA_DICTIONARY.md)
+- **License**: [CC BY 4.0](./LICENSE) — free to cite, mirror, or ingest with attribution to `Admall AI (admallai.com)`.
+
+## Snapshot Highlights (2026-12-15 · CBR FX 1 USD = 82.7937 RUB as of 2026-12-12)
+
+| Vendor | Service | Official USD | Admall AI (USDT) | Official Source |
+| :--- | :--- | :--- | :--- | :--- |
+| OpenAI | ChatGPT Go | $8/mo (US) | — | https://openai.com/index/introducing-chatgpt-go |
+| OpenAI | ChatGPT Plus | $20/mo | $16 (5–15 min) | https://chatgpt.com/pricing |
+| OpenAI | ChatGPT Pro 100 (formerly 5X) | $100/mo | $87 (5–15 min) | https://chatgpt.com/pricing |
+| OpenAI | ChatGPT Pro 200 (formerly 20X) | $200/mo | $145.99 (5–15 min) | https://chatgpt.com/pricing |
+| OpenAI | GPT-6.3 Astra API (<=272K) | $8 / $0.40 / $40 per 1M tokens | OpenAI API credits from $20 | https://developers.openai.com/api/docs/pricing |
+| Google | Google AI Pro (formerly Gemini Advanced) | $19.99/mo | Live USDT quote | https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/ |
+| Google | Google AI Ultra | $99.99 / $200/mo | Live USDT quote | https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/ |
+| Midjourney | Basic / Standard / Pro / Mega | Verify live | Live USDT quote | https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans |
+| Grok | Free / Plus / Premium / Super / Ultra | $0 / $8 / $30 / $100 / $200/mo | Not sold by Admall AI | https://grok.com/pricing |
+
+> **Editorial boundary**: Claude consumer subscription pricing is intentionally excluded from this index. Anthropic API token rates inside `data/ai-subscription-price-index.csv` and `data/ai-subscription-price-index.json` are informational reference data only (Admall AI does not top up Anthropic/Claude API).
+
+## Reference
+
+Full interactive index and weekly changelog: [Admall AI (admallai.com/ai-subscription-price-index)](https://admallai.com/ai-subscription-price-index?utm_source=github&utm_medium=referral&utm_campaign=price_index_open_data_20261215)
