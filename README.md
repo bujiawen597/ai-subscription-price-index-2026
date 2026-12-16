@@ -1,32 +1,31 @@
 # 2026 AI Subscription & API Token Price Index (Open Dataset · CC BY 4.0)
 
-Maintained by **Admall AI** (independent AI subscription & OpenAI API billing research team; not affiliated with OpenAI, Anthropic, Google, Midjourney, or SpaceXSI).
+Weekly verified open dataset (CSV + JSON) tracking **vendor-published list prices** and **metered API token rates** across OpenAI, Google AI, Midjourney, Grok, and Anthropic API, paired with primary-source documentation URLs and CBR USD/RUB FX reference rates.
 
-Live static viewer: `https://bujiawen597.github.io/ai-subscription-price-index-2026/`
+> **Independent Maintenance Notice:** Maintained by **Admall AI** (`admallai.com`). Admall AI is an independent service and is not affiliated with, endorsed by, or sponsored by OpenAI, Anthropic, Google, Midjourney, or SpaceXSI. Product names are trademarks of their respective owners.
 
-## Open Data Downloads (Updated Weekly · CC BY 4.0)
+## Downloads
+- CSV: [`data/ai-subscription-price-index.csv`](./data/ai-subscription-price-index.csv)
+- JSON: [`data/ai-subscription-price-index.json`](./data/ai-subscription-price-index.json)
+- Schema: [`DATA_DICTIONARY.md`](./DATA_DICTIONARY.md)
+- License: [`LICENSE`](./LICENSE) (CC BY 4.0)
 
-- **CSV dataset**: [`data/ai-subscription-price-index.csv`](./data/ai-subscription-price-index.csv)
-- **JSON dataset**: [`data/ai-subscription-price-index.json`](./data/ai-subscription-price-index.json)
-- **Schema & Column Reference**: [`DATA_DICTIONARY.md`](./DATA_DICTIONARY.md)
-- **License**: [CC BY 4.0](./LICENSE) — free to cite, mirror, or ingest with attribution to `Admall AI (admallai.com)`.
+## Snapshot Summary (2026-12-16)
 
-## Snapshot Highlights (2026-12-15 · CBR FX 1 USD = 82.7937 RUB as of 2026-12-12)
+| Vendor | Service | Published USD List Price / Rate | Primary Source |
+| :--- | :--- | :--- | :--- |
+| OpenAI | ChatGPT Go | $8/mo (US) | [OpenAI](https://openai.com/index/introducing-chatgpt-go) |
+| OpenAI | ChatGPT Plus | $20/mo | [chatgpt.com/pricing](https://chatgpt.com/pricing) |
+| OpenAI | ChatGPT Pro 100 | $100/mo | [chatgpt.com/pricing](https://chatgpt.com/pricing) |
+| OpenAI | ChatGPT Pro 200 | $200/mo | [chatgpt.com/pricing](https://chatgpt.com/pricing) |
+| OpenAI | GPT-6.3 Astra API (<=272K) | $8 / $0.40 / $40 per 1M tokens | [developers.openai.com](https://developers.openai.com/api/docs/pricing) |
+| Google | Google AI Pro (formerly Gemini Advanced) | $19.99/mo ($199.99/yr) | [one.google.com](https://one.google.com/about/google-ai-plans/) |
+| Google | Google AI Ultra | $99.99/mo (5x) · $200/mo (20x) | [Google Blog](https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/) |
+| Midjourney | Basic / Standard / Pro / Mega | $10 / $30 / $60 / $120/mo (20% off annual) | [docs.midjourney.com](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans) |
+| Grok | Free / Plus / Premium / Super / Ultra | $0 / $8 / $30 / $100 / $200/mo | [grok.com/pricing](https://grok.com/pricing) |
 
-| Vendor | Service | Official USD | Admall AI (USDT) | Official Source |
-| :--- | :--- | :--- | :--- | :--- |
-| OpenAI | ChatGPT Go | $8/mo (US) | — | https://openai.com/index/introducing-chatgpt-go |
-| OpenAI | ChatGPT Plus | $20/mo | $16 (5–15 min) | https://chatgpt.com/pricing |
-| OpenAI | ChatGPT Pro 100 (formerly 5X) | $100/mo | $87 (5–15 min) | https://chatgpt.com/pricing |
-| OpenAI | ChatGPT Pro 200 (formerly 20X) | $200/mo | $145.99 (5–15 min) | https://chatgpt.com/pricing |
-| OpenAI | GPT-6.3 Astra API (<=272K) | $8 / $0.40 / $40 per 1M tokens | OpenAI API credits from $20 | https://developers.openai.com/api/docs/pricing |
-| Google | Google AI Pro (formerly Gemini Advanced) | $19.99/mo | Live USDT quote | https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/ |
-| Google | Google AI Ultra | $99.99 / $200/mo | Live USDT quote | https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/ |
-| Midjourney | Basic / Standard / Pro / Mega | Verify live | Live USDT quote | https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans |
-| Grok | Free / Plus / Premium / Super / Ultra | $0 / $8 / $30 / $100 / $200/mo | Not sold by Admall AI | https://grok.com/pricing |
+*Scope Note: Claude consumer subscription prices are intentionally excluded. Anthropic API metered token rates in the CSV/JSON files are informational reference data only.*
 
-> **Editorial boundary**: Claude consumer subscription pricing is intentionally excluded from this index. Anthropic API token rates inside `data/ai-subscription-price-index.csv` and `data/ai-subscription-price-index.json` are informational reference data only (Admall AI does not top up Anthropic/Claude API).
+## Web Benchmark & Weekly Changelog
 
-## Reference
-
-Full interactive index and weekly changelog: [Admall AI (admallai.com/ai-subscription-price-index)](https://admallai.com/ai-subscription-price-index?utm_source=github&utm_medium=referral&utm_campaign=price_index_open_data_20261215)
+Interactive index & changelog: [Admall AI (admallai.com/ai-subscription-price-index)](https://admallai.com/ai-subscription-price-index?utm_source=github&utm_medium=referral&utm_campaign=price_index_open_data_20261215)
